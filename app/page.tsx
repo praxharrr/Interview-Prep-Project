@@ -16,7 +16,7 @@ export default function Home() {
 
       {started ? (
         <p className="mt-8 text-green-400 text-xl font-semibold">
-          Let's start your interview! 🎯
+          Lets start your interview! 🎯
         </p>
       ) : (
         <button
